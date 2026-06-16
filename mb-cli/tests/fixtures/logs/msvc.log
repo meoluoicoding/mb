@@ -1,0 +1,2 @@
+main3.cpp(15,5): error C2143: syntax error: missing ';' before '}'
+main3.cpp(22,10): warning C4100: 'turn': unreferenced formal parameter

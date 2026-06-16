@@ -1,0 +1,39 @@
+project_type = "mushroom bot contest"
+main_language = "Rust"
+
+important_files = [
+  "submission.rs",
+  "main3.cpp",
+  "src/search.rs",
+  "src/board.rs",
+  "src/eval.rs",
+  "src/timeman.rs",
+  "src/movegen.rs"
+]
+
+ignore = [
+  ".git",
+  "target",
+  "build",
+  "cmake-build-*",
+  "node_modules",
+  "dist",
+  "out",
+  ".mb"
+]
+
+[rules]
+items = [
+  "Do not allocate inside search hot path.",
+  "Do not print debug logs in final submission.",
+  "Prefer fixed arrays / SmallVec / ArrayVec in move loops.",
+  "Always respect strict time limit.",
+  "Keep JSON output stable for AI agent."
+]
+
+[commands]
+check_fast = "cargo check --message-format=json"
+check_full = "cargo fmt --check && cargo clippy --message-format=json && cargo test --message-format=json && cargo build --release --message-format=json"
+build = "cargo build --release"
+test = "cargo test"
+run = "cargo run --release"

@@ -1,0 +1,12 @@
+C:\Users\khoa\Desktop\mb\target\debug\deps\ignore-af5309e508e8c8cd.d: C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\lib.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\default_types.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\dir.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\gitignore.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\overrides.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\pathutil.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\types.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\walk.rs
+
+C:\Users\khoa\Desktop\mb\target\debug\deps\libignore-af5309e508e8c8cd.rmeta: C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\lib.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\default_types.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\dir.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\gitignore.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\overrides.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\pathutil.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\types.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\walk.rs
+
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\lib.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\default_types.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\dir.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\gitignore.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\overrides.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\pathutil.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\types.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ignore-0.4.26\src\walk.rs:

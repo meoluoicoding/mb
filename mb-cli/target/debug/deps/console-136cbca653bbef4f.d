@@ -1,0 +1,12 @@
+C:\Users\khoa\Desktop\mb\target\debug\deps\console-136cbca653bbef4f.d: C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\lib.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\common_term.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\kb.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\term.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\utils.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\windows_term\mod.rs
+
+C:\Users\khoa\Desktop\mb\target\debug\deps\libconsole-136cbca653bbef4f.rlib: C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\lib.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\common_term.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\kb.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\term.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\utils.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\windows_term\mod.rs
+
+C:\Users\khoa\Desktop\mb\target\debug\deps\libconsole-136cbca653bbef4f.rmeta: C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\lib.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\common_term.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\kb.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\term.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\utils.rs C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\windows_term\mod.rs
+
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\lib.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\common_term.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\kb.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\term.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\utils.rs:
+C:\Users\khoa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\console-0.16.3\src\windows_term\mod.rs:
