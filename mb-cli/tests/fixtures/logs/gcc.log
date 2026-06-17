@@ -1,0 +1,2 @@
+main3.cpp:15:5: error: expected ';' before '}' token
+main3.cpp:22:10: warning: unused parameter 'turn'
